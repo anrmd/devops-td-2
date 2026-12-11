@@ -5,4 +5,4 @@ jobs:
   echo:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "New push !"
+      - run: echo "New push 2!"
