@@ -1,0 +1,8 @@
+name: Automated
+on: push
+
+jobs:
+  echo:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "New push !"
