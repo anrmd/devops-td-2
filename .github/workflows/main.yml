@@ -1,0 +1,21 @@
+name : Hello PR
+
+on:
+  pull_request:
+    branches:
+    - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Recupre le code
+        uses: actions/checkout@v3
+        
+      - name: installer python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.x'
+      
+      - name: lancer python
+        run: python main.py
