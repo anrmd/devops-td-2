@@ -1,0 +1,12 @@
+name: Moon
+on: 
+  workflow_dispatch
+  
+jobs:
+  moon:
+    runs-on: ubuntu-latest
+    steps:
+      - name: CURL-ACTION
+        uses: enflo/curl-action@fabe347922c7a9e88bafa15c4b7d6326ea802695
+        with:
+          curl: wttr.in/Moon
